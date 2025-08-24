@@ -141,11 +141,3 @@ class Pokemon {
 
 
 ---
-
-## 🐞 Dicas de debug
-
-- Prefira `debugPrint` em vez de `print` (não trunca)
-- Se a dex não abrir pela evolução, confira se você está passando `allPokemon` para a `DexPage`
-- Em HTTP local no emulador Android: use `10.0.2.2` no lugar de `localhost`
-
----
